@@ -94,14 +94,12 @@ def create_confidence_chart(predictions: Dict[str, Dict]) -> go.Figure:
         title="Model Confidence vs Risk Scores",
         xaxis=dict(title="Model"),
         yaxis=dict(
-            title="Confidence",
-            titlefont=dict(color="blue"),
+            title=dict(text="Confidence", font=dict(color="blue")),
             tickfont=dict(color="blue"),
             range=[0, 1]
         ),
         yaxis2=dict(
-            title="Risk Score (normalized)",
-            titlefont=dict(color="red"),
+            title=dict(text="Risk Score (normalized)", font=dict(color="red")),
             tickfont=dict(color="red"),
             overlaying="y",
             side="right",
