@@ -594,7 +594,7 @@ def create_temperature_forecast_chart(historical_data: pd.DataFrame,
         future_timestamps = list(range(start_index, start_index + forecast_horizon))
     
     # Plot predictions for each model
-    colors = ['red', 'green', 'orange', 'purple', 'brown']
+    colors = ['#FF0000', '#00FF00', '#FFA500', '#800080', '#A52A2A']
     
     for idx, (model_name, prediction) in enumerate(predictions.items()):
         color = colors[idx % len(colors)]
