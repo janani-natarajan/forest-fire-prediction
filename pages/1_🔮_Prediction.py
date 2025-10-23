@@ -258,7 +258,7 @@ def main():
                    'Precipitation', 'Elevation', 'Fire History']
         importance = np.random.dirichlet(np.ones(len(features))) * 100
         
-        fig = px.horizontal_bar(
+        fig = px.bar(
             x=importance,
             y=features,
             orientation='h',
